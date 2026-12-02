@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="synth_1" LaunchPart="xc7a35tcpg236-2" LaunchTime="1796216531">
+  <File Type="PA-TCL" Name="basys3_top.tcl"/>
+  <File Type="RDS-PROPCONSTRS" Name="basys3_top_drc_synth.rpt"/>
+  <File Type="REPORTS-TCL" Name="basys3_top_reports.tcl"/>
+  <File Type="RDS-RDS" Name="basys3_top.vds"/>
+  <File Type="RDS-UTIL" Name="basys3_top_utilization_synth.rpt"/>
+  <File Type="RDS-UTIL-PB" Name="basys3_top_utilization_synth.pb"/>
+  <File Type="RDS-DCP" Name="basys3_top.dcp"/>
+  <File Type="VDS-TIMINGSUMMARY" Name="basys3_top_timing_summary_synth.rpt"/>
+  <File Type="VDS-TIMING-PB" Name="basys3_top_timing_summary_synth.pb"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PPRDIR/basys3_top.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/ste_debounce.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/ste_debounce_array.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/ste_pulse.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/seg7_top.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/bd/soc_top/soc_top.bd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/SoC_Dice_Plain/ahb3lite_pkg.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../Users/x32g55/Downloads/SoC_Dice_Plain/ahb3lite_pkg.sv"/>
+        <Attr Name="ImportTime" Val="1790758567"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/SoC_Dice_Plain/apb_master.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../Users/x32g55/Downloads/SoC_Dice_Plain/apb_master.sv"/>
+        <Attr Name="ImportTime" Val="1790758566"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/SoC_Dice_Plain/ahb3lite_bfm.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../Users/x32g55/Downloads/SoC_Dice_Plain/ahb3lite_bfm.sv"/>
+        <Attr Name="ImportTime" Val="1790758568"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PGENDIR/sources_1/bd/soc_top/hdl/soc_top_wrapper.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/SoC_Dice_Plain/ledcntrl_top.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/ledcntrl_top.sv"/>
+        <Attr Name="ImportTime" Val="1791365030"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="basys3_top"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PPRDIR/basys3_top.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2023"/>
+    <Step Id="synth_design">
+      <Option Id="IncrementalMode">2</Option>
+    </Step>
+  </Strategy>
+  <BlockFileSet Type="BlockSrcs" Name="soc_top_microblaze_riscv_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="soc_top_lmb_bram_if_cntlr_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="soc_top_axi_gpio_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="soc_top_proc_sys_reset_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="soc_top_axi_timer_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="soc_top_blk_mem_gen_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="soc_top_mdm_riscv_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="soc_top_axi_intc_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="soc_top_axi_uartlite_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="soc_top_axi_smc_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="soc_top_axi_apb_bridge_0_1"/>
+</GenRun>
